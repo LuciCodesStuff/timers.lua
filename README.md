@@ -20,7 +20,7 @@ if timer:update( ) then
     timer = nil
 end
 
--- This timer repeats 3 timers
+-- This timer repeats 3 times
 -- Timers.new( duration, callback, repetitions )
 local repeatingTimer = Timers.new( 60, function () print( "bar") end, 3 )
 
