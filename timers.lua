@@ -1,5 +1,5 @@
 local timers = {
-    _VERSION = "timers.lua 0.1.0",
+    _VERSION = "timers.lua 0.1.1",
     _DESCRIPTION = "It does callback timers",
     _URL = "https://github.com/LuciCodesStuff/timers.lua",
     _LICENSE = [[
@@ -31,10 +31,10 @@ local Timers    = { }
 local Timers_mt = { __index = Timers }
 
 function Timers:update( dt )
-    return self:set( self.clock + dt )
+    return self:_set( self.clock + dt )
 end
 
-function Timers:set( clock )
+function Timers:_set( clock )
     if self.finished then
         return true
     end
@@ -58,7 +58,7 @@ end
 function Timers:reset( )
     self.finished = false
     self.repeats  = self._repeats
-    return self:set( 0 )
+    return self:_set( 0 )
 end
 
 function timers.new( duration, callback, repeats )
