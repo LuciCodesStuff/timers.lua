@@ -1,5 +1,16 @@
+--[[
+     _   _                           _             
+    | | (_)                         | |            
+    | |_ _ _ __ ___   ___ _ __ ___  | |_   _  __ _ 
+    | __| | '_ ` _ \ / _ \ '__/ __| | | | | |/ _` |
+    | |_| | | | | | |  __/ |  \__ \_| | |_| | (_| |
+     \__|_|_| |_| |_|\___|_|  |___(_)_|\__,_|\__,_|
+
+     "I really needed a callback timer, so it does callback timers" - Luci, author of timers.lua
+--]]
+
 local timers = {
-    _VERSION     = "timers.lua 0.2.0",
+    _VERSION     = "timers.lua 0.2.1",
     _DESCRIPTION = "It does callback timers",
     _URL         = "https://github.com/LuciCodesStuff/timers.lua",
     _LICENSE     = [[
